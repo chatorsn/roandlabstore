@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FFF8F0">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ROAND LAB"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#8B7355"
+        android:letterSpacing="0.15"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KOREAN SKINCARE"
+        android:textSize="12sp"
+        android:textColor="#C4A882"
+        android:letterSpacing="0.3"
+        android:layout_marginBottom="48dp"/>
+
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Имя пользователя"
+        android:textColorHint="#C4A882"
+        android:textColor="#5C4A3A"
+        android:background="@drawable/edit_background"
+        android:paddingHorizontal="20dp"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Пароль"
+        android:textColorHint="#C4A882"
+        android:textColor="#5C4A3A"
+        android:inputType="textPassword"
+        android:background="@drawable/edit_background"
+        android:paddingHorizontal="20dp"
+        android:textSize="16sp"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="СОЗДАТЬ АККАУНТ"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#C4A882"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Уже есть аккаунт? Войти"
+        android:textColor="#8B7355"
+        android:textSize="14sp"
+        android:padding="8dp"/>
+
+</LinearLayout>

@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Roandlabapp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#F5E6D3</item>
+        <item name="colorPrimaryDark">#E8D5C4</item>
+        <item name="colorAccent">#C4A882</item>
+        <item name="android:windowBackground">#FFF8F0</item>
+        <item name="android:statusBarColor">#E8D5C4</item>
+    </style>
+</resources>

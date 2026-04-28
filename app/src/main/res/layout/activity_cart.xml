@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF8F0"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="КОРЗИНА"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#8B7355"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Итого: 0 товаров"
+        android:textSize="16sp"
+        android:textColor="#5C4A3A"
+        android:layout_marginBottom="16dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:id="@+id/containerCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnClearCart"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="ОЧИСТИТЬ КОРЗИНУ"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#C4A882"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnBackToCatalog"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="НАЗАД В КАТАЛОГ"
+        android:textColor="#8B7355"
+        android:backgroundTint="#F5E6D3"/>
+
+</LinearLayout>
